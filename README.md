@@ -27,4 +27,4 @@ I am the sole developer. I handled the design, frontend, database, deployment an
 ## Contact
 - Portfolio: https://ayoub-meziani.github.io/ayoub-meziani-portfolio
 - LinkedIn: https://www.linkedin.com/in/ayoub-meziani-6783992a2
-- Email: ayoubmeziani@gmail.com
+- Email: ayoubmeziani0002@gmail.com
